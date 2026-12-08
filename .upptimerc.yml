@@ -14,10 +14,6 @@
     {
       "name": "dr/cr",
       "url": "https://app.drcr.ca"
-    },
-    {
-      "name": "Edfam",
-      "url": "https://edfam.ca"
     }
   ],
   "skipDescriptionUpdate": true,
