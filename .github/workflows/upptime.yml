@@ -75,7 +75,7 @@ jobs:
         if: env.COMMAND == 'graphs'
         with:
           node-version: "26"
-      - uses: upptime/uptime-monitor@v1.46.5
+      - uses: upptime/uptime-monitor@v1.46.6
         with:
           command: ${{ env.COMMAND }}
         env:
